@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Activity Diagram - Logistics">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Начало -->
+        <mxCell id="start" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="30" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Создание заказа -->
+        <mxCell id="createOrder" value="Клиент создает заказ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="120" y="50" width="140" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Проверка товаров -->
+        <mxCell id="checkStock" value="Система проверяет наличие товаров" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc" vertex="1" parent="1">
+          <mxGeometry x="300" y="50" width="180" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Ветвление: товары в наличии -->
+        <mxCell id="stockDecision" value="Товары в наличии?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc" vertex="1" parent="1">
+          <mxGeometry x="510" y="50" width="80" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Подтверждение заказа -->
+        <mxCell id="confirmOrder" value="Заказ подтвержден" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4" vertex="1" parent="1">
+          <mxGeometry x="620" y="20" width="140" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Уведомление об изменении заказа -->
+        <mxCell id="notifyChange" value="Отправить уведомление о недоступности" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc" vertex="1" parent="1">
+          <mxGeometry x="620" y="90" width="180" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Оплата заказа -->
+        <mxCell id="payment" value="Клиент выбирает способ оплаты" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc" vertex="1" parent="1">
+          <mxGeometry x="830" y="20" width="200" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Онлайн-платеж -->
+        <mxCell id="onlinePayment" value="Система проверяет платеж через шлюз" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="1050" y="20" width="220" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Платеж успешен -->
+        <mxCell id="paymentSuccess" value="Платеж успешен" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4" vertex="1" parent="1">
+          <mxGeometry x="1280" y="20" width="140" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Платеж отклонен -->
+        <mxCell id="paymentFail" value="Платеж отклонен, уведомление клиенту" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc" vertex="1" parent="1">
+          <mxGeometry x="1280" y="70" width="200" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Сборка заказа -->
+        <mxCell id="assembleOrder" value="Склад собирает заказ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="1500" y="20" width="180" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Доставка курьером -->
+        <mxCell id="courierDelivery" value="Служба доставки отправляет заказ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc" vertex="1" parent="1">
+          <mxGeometry x="1720" y="0" width="200" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Пункт самовывоза -->
+        <mxCell id="pickupNotify" value="Уведомление о готовности заказа" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc" vertex="1" parent="1">
+          <mxGeometry x="1720" y="50" width="220" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Конец -->
+        <mxCell id="end" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="2000" y="20" width="30" height="30" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

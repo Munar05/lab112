@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Sequence Diagram - Online Course">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Участники -->
+        <mxCell id="user" value="Пользователь" style="swimlane;fillColor=#dae8fc;rounded=1" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="120" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="system" value="Система" style="swimlane;fillColor=#ffe6cc;rounded=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="50" width="120" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="gateway" value="Платежный шлюз" style="swimlane;fillColor=#f8cecc;rounded=1" vertex="1" parent="1">
+          <mxGeometry x="350" y="50" width="140" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="db" value="База данных" style="swimlane;fillColor=#d5e8d4;rounded=1" vertex="1" parent="1">
+          <mxGeometry x="520" y="50" width="140" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Взаимодействия -->
+        <mxCell id="register" value="Выбирает курс" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;html=1" edge="1" source="user" target="system" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="checkAvailability" value="Проверяет доступность курса" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;html=1" edge="1" source="system" target="db" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="courseAvailable" value="Курс доступен?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc" vertex="1" parent="1">
+          <mxGeometry x="200" y="120" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="addUser" value="Добавить пользователя в курс" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;html=1" edge="1" source="system" target="db" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Оплата -->
+        <mxCell id="choosePayment" value="Выбор способа оплаты" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="50" y="200" width="140" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="paymentProcess" value="Система проверяет платеж" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc" vertex="1" parent="1">
+          <mxGeometry x="200" y="200" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="paymentDecision" value="Платеж успешен?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc" vertex="1" parent="1">
+          <mxGeometry x="400" y="200" width="120" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Прохождение курса -->
+        <mxCell id="startLearning" value="Начало обучения" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4" vertex="1" parent="1">
+          <mxGeometry x="50" y="300" width="140" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="checkResults" value="Проверка результатов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc" vertex="1" parent="1">
+          <mxGeometry x="200" y="300" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="issueCertificate" value="Выдача сертификата" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4" vertex="1" parent="1">
+          <mxGeometry x="400" y="300" width="140" height="40" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
